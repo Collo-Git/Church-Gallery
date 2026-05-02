@@ -1,0 +1,151 @@
+html, body {
+  height: 100%;
+  margin-bottom: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial;
+  display: flex;
+  flex-direction: column;
+  background-image: url(background.png);
+  background-size: cover;
+}
+
+.logo {
+  width: 150px;
+  margin: 0;
+}
+
+.navigation {
+  margin: 0;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5%;
+}
+
+.header-links {
+  display: flex;
+  gap: 20px;
+  margin-right: 5%;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  text-decoration: orange;
+  color: rgb(255, 247, 0);
+}
+
+.nav-link:active {
+  text-decoration: orange;
+  color: rgb(255, 247, 0);
+}
+
+footer {
+  background-color: rgba(0, 0, 0, 0.7);
+  margin-bottom: 0;
+  width: 100%;
+}
+
+.info {
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 20px 0;
+  font-size: 12px;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  gap:8px;
+}
+
+i {
+  margin-right: 8px;
+  margin-bottom: 8px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.login-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex: 1;
+}
+
+h2 {
+  font-size: 40px;
+  font-family: 'Fjalla One', sans-serif;
+  text-align: center;
+  color: white;
+  margin: 10px 0 20px 0;
+}
+
+form {
+  width: 450px;
+  padding: 40px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  color: #fff;
+}
+
+input[type="password"] {
+  position: relative;
+  margin-top: 15px;
+  margin-bottom: 10px;
+  padding: 10px;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid #fff;
+  outline: none;
+  color: #fff;
+  font-size: 16px;
+}
+
+input[type="password"]::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+  text-align: center;
+}
+
+input[type="password"]:focus {
+  border-bottom: 2px solid orange;
+}
+
+button {
+  padding: 10px;
+  background: #fff;
+  border: none;
+  border-radius: 5px;
+  color: #333;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: orange;
+  color: #fff;
+}
